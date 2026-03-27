@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "John Smith", "email": "john@gmail.com", "phone": "9876543210" },
+  { "id": 2, "name": "Emma Watson", "email": "emma@gmail.com", "phone": "9876543211" },
+  { "id": 3, "name": "Michael Brown", "email": "michael@gmail.com", "phone": "9876543212" },
+  { "id": 4, "name": "Sophia Lee", "email": "sophia@gmail.com", "phone": "9876543213" },
+  { "id": 5, "name": "David Miller", "email": "david@gmail.com", "phone": "9876543214" }
+]
